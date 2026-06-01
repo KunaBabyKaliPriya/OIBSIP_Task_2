@@ -1,0 +1,141 @@
+================================================================
+CUSTOMER SEGMENTATION ANALYSIS — INSIGHTS, LINKEDIN & DEMO SCRIPT
+Oasis Infobyte Internship · Task 2 · Kali Priya
+================================================================
+
+----------------------------------------------------------------
+A. KEY DATA INSIGHTS
+----------------------------------------------------------------
+1. Member ages cluster around 28–45 — UrbanCart is a working-age brand.
+2. Income is roughly normal (mean ≈ $62k) with a long right tail of high
+   earners worth targeting with premium SKUs.
+3. Spending Score is spread broadly across 1–99 — exactly the case where
+   one-size-fits-all marketing wastes budget.
+4. Gender splits ~54/46 and has nearly identical spending medians, so it
+   is a WEAK segmentation axis on its own.
+5. The strongest behavioural correlation is Income ↔ Avg Basket Value;
+   the strongest negative is Age ↔ Spending Score (older members spend
+   slightly less per visit).
+6. Frequent visitors do NOT have bigger baskets — they buy small and often.
+   That alone justifies clustering on visits + basket value, not just
+   the classic income/spending pair.
+
+----------------------------------------------------------------
+B. THE FIVE CUSTOMER SEGMENTS (k = 5, chosen via Elbow Method)
+----------------------------------------------------------------
+Cluster 0 — Quiet Mainstream
+   Mid-low income (~$47k), low spending (~37), modest visits.
+   Action: gentle nudges — abandoned-cart + back-in-stock emails.
+
+Cluster 1 — Cautious High-Earners  ⭐ biggest opportunity
+   High income (~$77k) but LOWEST spending (~29).
+   Action: win-back vouchers, premium-category teasers, free shipping
+   on premium SKUs.
+
+Cluster 2 — Engaged Mainstream
+   Mid income (~$64k), high spending (~74), good visits.
+   Action: loyalty-tier perks, birthday rewards, referral incentives.
+
+Cluster 3 — Premium Loyalists   ⭐ highest value per head
+   High income (~$83k), high spending (~62), biggest baskets (~$79).
+   Action: concierge service, early access drops, hand-written thanks.
+
+Cluster 4 — Frequent Bargain Hunters
+   Lower income (~$36k), high spending (~64), highly engaged.
+   Action: bundle deals, gamified loyalty points, free-shipping thresholds.
+
+----------------------------------------------------------------
+C. BUSINESS RECOMMENDATIONS
+----------------------------------------------------------------
+- Marketing: build five personalised email tracks instead of one blast.
+- Retention: a VIP tier protects Cluster 3 — a 5 % churn drop here pays
+  for the whole segmentation program.
+- Win-back: spend the next marketing dollar on Cluster 1 (biggest gap
+  between capacity and behaviour).
+- Promotion: keep deal-heavy campaigns focused on Cluster 4; don't
+  dilute brand by sending them to Cluster 3.
+- Cost control: stop blanket discounts to Cluster 0 — measure response
+  to one re-engagement campaign first, then decide.
+
+----------------------------------------------------------------
+D. LINKEDIN POST (ready to paste)
+----------------------------------------------------------------
+🚀 Just wrapped up Task 2 of my Oasis Infobyte Data Analytics Internship:
+Customer Segmentation Analysis.
+
+Instead of the usual income + spending-score combo, I added two behaviour
+features — VisitsPerMonth and AvgBasketValue — and let K-Means find the
+natural groups inside a 320-member loyalty dataset.
+
+The result? Five clean segments, each with a real business action:
+  • Premium Loyalists — protect with a VIP tier
+  • Cautious High-Earners — the biggest untapped revenue pool 💡
+  • Engaged Mainstream — the reliable backbone of revenue
+  • Frequent Bargain Hunters — reward engagement with bundles
+  • Quiet Mainstream — re-engage, don't blanket-discount
+
+Biggest lesson: gender barely separated customers, but *behaviour* did.
+Segmenting on what people DO beats segmenting on who they ARE.
+
+Tech: Python · Pandas · Scikit-Learn · Seaborn · Jupyter
+
+#DataAnalytics #MachineLearning #CustomerSegmentation #KMeans
+#OasisInfobyte #Internship #Python #DataScience
+
+----------------------------------------------------------------
+E. KEY ACHIEVEMENTS (for resume / portfolio)
+----------------------------------------------------------------
+- Designed an original behaviour-rich dataset (4 features, not the usual 2).
+- Cleaned 320 records: handled missing values via median imputation and
+  removed duplicate loyalty IDs.
+- Selected k = 5 using the Elbow Method with clear justification.
+- Translated abstract cluster centroids into 5 named business personas.
+- Produced 10 publication-ready visualisations and a fully narrated notebook.
+
+----------------------------------------------------------------
+F. DEMO VIDEO SCRIPT (2–3 minutes)
+----------------------------------------------------------------
+[0:00–0:15] Hook
+"Hi, I'm Kali Priya. For Task 2 of my Oasis Infobyte internship I built a
+Customer Segmentation project — but I added a twist that makes the
+insights sharper than the usual notebook you'll find online."
+
+[0:15–0:35] Problem
+"UrbanCart, a fictional e-commerce brand, sends the same campaigns to
+every loyalty member. That wastes budget. The goal: find natural customer
+groups using clustering and recommend specific actions for each."
+
+[0:35–1:00] Dataset & cleaning
+"I built a 320-row synthetic dataset with seven fields, including two I
+rarely see in tutorial projects — visits per month and average basket
+value. I cleaned missing income and visit values with median imputation
+and removed three duplicate loyalty IDs."
+
+[1:00–1:30] EDA highlight
+"EDA showed gender splits almost evenly and barely affects spending — a
+weak axis. But income vs basket value, and visits vs basket value, both
+showed real structure. That confirmed the four behavioural features I'd
+use for clustering."
+
+[1:30–2:00] Modelling
+"I standardised the features so income wouldn't dominate, then ran K-Means
+with k from 1 to 10. The elbow flattened at k = 5, so I went with five
+clusters."
+
+[2:00–2:35] Findings
+"Five personas emerged: Premium Loyalists, Cautious High-Earners,
+Engaged Mainstream, Frequent Bargain Hunters, and Quiet Mainstream. The
+most interesting is Cautious High-Earners — high income but the LOWEST
+spending. That's the biggest untapped revenue pool, and it's invisible if
+you only cluster on income and spending score."
+
+[2:35–3:00] Wrap
+"For each segment I wrote a concrete action — VIP perks, win-back
+vouchers, bundle deals, or re-engagement emails. Full code, charts and
+recommendations are in the notebook and README. Thanks for watching!"
+
+Talking points to keep on screen:
+  • Original 4-feature dataset (not the usual 2)
+  • k = 5 via Elbow Method
+  • Behaviour beats demographics for segmentation
+  • Every cluster → one clear business action
